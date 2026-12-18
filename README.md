@@ -44,7 +44,7 @@ python scripts/run_react_e2e.py /absolute/path/to/target-repository \
   --max-turns 30 --context-mode legacy --command-timeout 600
 ```
 
-The final command calls the model and starts Docker containers. Use a fresh output directory for each run. Temperature is 0 for agent decisions; the default budget is 30 ReAct turns.
+The final command calls the model and starts Docker containers. Use a fresh output directory for each run. The command above uses `--max-turns 30` as a quick single-repository example (temperature 0); our full benchmark evaluation uses a budget of 100 LLM calls and two hours per repository.
 
 Exit code 0 indicates builder success, 1 indicates unsuccessful construction, and 2 can indicate missing API credentials or invalid arguments.
 
